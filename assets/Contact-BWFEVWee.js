@@ -1,0 +1,1 @@
+import{n as e,t}from"./index-CvxWPOdG.js";var n=e();function r(){return t(`contact`,`Contact Us`),(0,n.jsxs)(`section`,{id:`contact`,className:`section`,children:[(0,n.jsx)(`h2`,{children:`Contact Us`}),(0,n.jsx)(`p`,{children:`Email: contact@abinfotech.com`}),(0,n.jsx)(`p`,{children:`Location: India`}),(0,n.jsx)(`p`,{children:`Phone: +91 90000 00000`})]})}export{r as default};
